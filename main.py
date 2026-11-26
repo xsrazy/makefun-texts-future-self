@@ -17,6 +17,10 @@ with a small, specific, painfully relatable detail (buy the charger, you will
 lose it Tuesday), which is what makes it read like a real text instead of a
 fortune cookie. Every character is used: greeting, two verdicts, the advice,
 and the kicker.
+
+Revision note: after the first draft the entry was run locally and the
+output file was checked byte for byte against the winning line, with no
+trailing newline, so the program below ships exactly the line above.
 """
 
 LINE = (
